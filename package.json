@@ -1,0 +1,26 @@
+{
+  "name": "cybershop-monorepo",
+  "version": "1.0.0",
+  "description": "CyberShop - High Performance E-Commerce Platform",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "data:import": "npm --prefix server run data:import",
+    "data:destroy": "npm --prefix server run data:destroy"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "keywords": [
+    "ecommerce",
+    "mern",
+    "express",
+    "react",
+    "mongodb",
+    "cyberpunk"
+  ],
+  "author": "Jeevanand J",
+  "license": "MIT"
+}

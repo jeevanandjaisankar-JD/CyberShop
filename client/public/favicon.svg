@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#090a0f"/>
+  <polygon points="50,15 85,35 85,65 50,85 15,65 15,35" stroke="#00f0ff" stroke-width="4" fill="rgba(0, 240, 255, 0.1)"/>
+  <circle cx="50" cy="50" r="14" fill="#00f0ff" filter="drop-shadow(0 0 8px #00f0ff)"/>
+  <path d="M30 50 H40 M60 50 H70 M50 30 V40 M50 60 V70" stroke="#ff007f" stroke-width="3" stroke-linecap="round"/>
+</svg>
